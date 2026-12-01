@@ -1,0 +1,253 @@
+case_id,intake_date,intake_month,case_type,lawyer,document_pages,prep_hours_manual,dismissal_date,filing_deadline,business_days_left_at_intake,urgent_lt5_business_days,late_inconsistency_found,billable_hours,synthetic
+C-0206,2025-12-01,2025-12,Dismissal (despido),Lawyer C,71,2.86,2025-11-10,2025-12-09,5,False,False,10.9,True
+C-0088,2025-12-02,2025-12,Change of working conditions,Lawyer B,31,1.38,,,,False,False,7.0,True
+C-0167,2025-12-02,2025-12,Dismissal (despido),Lawyer C,77,3.14,2025-11-20,2025-12-19,12,False,False,8.5,True
+C-0049,2025-12-03,2025-12,Dismissal (despido),Lawyer B,126,4.01,2025-11-06,2025-12-04,1,True,False,4.6,True
+C-0121,2025-12-04,2025-12,Other employment matters,Lawyer A (partner),92,3.44,,,,False,False,10.6,True
+C-0164,2025-12-08,2025-12,Other employment matters,Lawyer A (partner),110,4.05,,,,False,False,9.0,True
+C-0183,2025-12-09,2025-12,Dismissal (despido),Lawyer A (partner),40,1.62,2025-11-11,2025-12-10,1,True,False,9.3,True
+C-0069,2025-12-15,2025-12,Change of working conditions,Lawyer B,93,3.45,,,,False,False,11.3,True
+C-0131,2025-12-15,2025-12,Dismissal (despido),Lawyer B,27,2.05,2025-12-12,2026-01-16,19,False,False,11.1,True
+C-0238,2026-01-01,2026-01,Wage claim (reclamación de cantidad),Lawyer C,62,2.68,,,,False,False,14.3,True
+C-0001,2026-01-02,2026-01,Wage claim (reclamación de cantidad),Lawyer A (partner),38,2.45,,,,False,False,3.1,True
+C-0076,2026-01-02,2026-01,Dismissal (despido),Lawyer C,52,2.83,2025-12-09,2026-01-13,6,False,False,9.7,True
+C-0174,2026-01-05,2026-01,Dismissal (despido),Lawyer A (partner),35,1.88,2025-12-11,2026-01-15,7,False,False,10.0,True
+C-0010,2026-01-05,2026-01,Wage claim (reclamación de cantidad),Lawyer C,50,2.54,,,,False,False,9.7,True
+C-0034,2026-01-09,2026-01,Wage claim (reclamación de cantidad),Lawyer C,123,4.33,,,,False,True,7.5,True
+C-0138,2026-01-13,2026-01,Dismissal (despido),Lawyer A (partner),18,1.72,2025-12-22,2026-01-26,9,False,False,14.5,True
+C-0250,2026-01-19,2026-01,Wage claim (reclamación de cantidad),Lawyer C,30,2.29,,,,False,False,10.9,True
+C-0157,2026-01-20,2026-01,Change of working conditions,Lawyer B,21,1.0,,,,False,False,12.6,True
+C-0020,2026-01-28,2026-01,Wage claim (reclamación de cantidad),Lawyer A (partner),83,3.54,,,,False,False,7.7,True
+C-0197,2026-01-28,2026-01,Dismissal (despido),Lawyer C,126,4.28,2026-01-16,2026-02-13,12,False,False,9.2,True
+C-0160,2026-01-29,2026-01,Dismissal (despido),Lawyer C,39,2.99,2026-01-02,2026-02-02,2,True,False,6.2,True
+C-0038,2026-01-30,2026-01,Dismissal (despido),Lawyer B,31,2.04,2026-01-28,2026-02-25,18,False,False,8.6,True
+C-0019,2026-01-30,2026-01,Dismissal (despido),Lawyer B,34,2.24,2026-01-12,2026-02-09,6,False,False,10.4,True
+C-0107,2026-02-02,2026-02,Wage claim (reclamación de cantidad),Lawyer B,25,2.37,,,,False,False,6.8,True
+C-0123,2026-02-02,2026-02,Dismissal (despido),Lawyer B,75,2.49,2026-01-13,2026-02-10,6,False,False,12.7,True
+C-0026,2026-02-03,2026-02,Wage claim (reclamación de cantidad),Lawyer C,70,3.59,,,,False,False,5.9,True
+C-0079,2026-02-03,2026-02,Dismissal (despido),Lawyer B,45,2.41,2026-01-19,2026-02-16,9,False,False,9.0,True
+C-0147,2026-02-06,2026-02,Wage claim (reclamación de cantidad),Lawyer B,79,3.08,,,,False,True,3.0,True
+C-0115,2026-02-09,2026-02,Dismissal (despido),Lawyer A (partner),104,2.84,2026-01-26,2026-02-23,10,False,True,3.9,True
+C-0057,2026-02-10,2026-02,Dismissal (despido),Lawyer A (partner),53,2.71,2026-02-04,2026-03-04,16,False,False,9.5,True
+C-0182,2026-02-10,2026-02,Wage claim (reclamación de cantidad),Lawyer A (partner),70,3.08,,,,False,False,3.2,True
+C-0175,2026-02-11,2026-02,Wage claim (reclamación de cantidad),Lawyer B,35,1.23,,,,False,False,9.1,True
+C-0012,2026-02-11,2026-02,Dismissal (despido),Lawyer B,88,2.82,2026-02-03,2026-03-03,14,False,False,7.1,True
+C-0068,2026-02-12,2026-02,Dismissal (despido),Lawyer C,61,2.75,2026-01-21,2026-02-18,4,True,False,12.0,True
+C-0070,2026-02-12,2026-02,Other employment matters,Lawyer A (partner),124,4.59,,,,False,False,8.8,True
+C-0179,2026-02-16,2026-02,Dismissal (despido),Lawyer C,71,3.68,2026-01-20,2026-02-17,1,True,False,9.4,True
+C-0093,2026-02-18,2026-02,Wage claim (reclamación de cantidad),Lawyer B,15,1.95,,,,False,True,7.4,True
+C-0170,2026-02-23,2026-02,Change of working conditions,Lawyer C,44,1.87,,,,False,False,10.1,True
+C-0052,2026-02-23,2026-02,Wage claim (reclamación de cantidad),Lawyer B,54,2.2,,,,False,False,3.7,True
+C-0036,2026-02-23,2026-02,Dismissal (despido),Lawyer C,95,3.21,2026-02-17,2026-03-17,16,False,False,8.5,True
+C-0151,2026-02-23,2026-02,Other employment matters,Lawyer A (partner),69,3.21,,,,False,False,9.0,True
+C-0158,2026-02-23,2026-02,Dismissal (despido),Lawyer B,15,1.61,2026-02-05,2026-03-05,8,False,False,14.4,True
+C-0227,2026-02-24,2026-02,Dismissal (despido),Lawyer C,64,2.35,2026-02-19,2026-03-19,17,False,False,4.2,True
+C-0193,2026-02-24,2026-02,Dismissal (despido),Lawyer B,31,2.0,2026-01-29,2026-02-26,2,True,False,6.7,True
+C-0042,2026-02-26,2026-02,Dismissal (despido),Lawyer A (partner),113,3.58,2026-02-18,2026-03-18,14,False,False,7.8,True
+C-0087,2026-02-26,2026-02,Dismissal (despido),Lawyer C,85,3.22,2026-02-25,2026-03-25,19,False,True,3.0,True
+C-0130,2026-02-26,2026-02,Wage claim (reclamación de cantidad),Lawyer B,19,1.89,,,,False,True,9.7,True
+C-0225,2026-02-26,2026-02,Other employment matters,Lawyer C,65,3.41,,,,False,False,12.4,True
+C-0144,2026-02-27,2026-02,Dismissal (despido),Lawyer C,141,4.89,2026-02-20,2026-03-20,15,False,False,11.5,True
+C-0086,2026-03-02,2026-03,Wage claim (reclamación de cantidad),Lawyer C,64,2.88,,,,False,False,7.8,True
+C-0186,2026-03-05,2026-03,Wage claim (reclamación de cantidad),Lawyer C,15,1.0,,,,False,False,8.3,True
+C-0249,2026-03-05,2026-03,Dismissal (despido),Lawyer C,21,1.42,2026-02-12,2026-03-12,5,False,False,10.1,True
+C-0149,2026-03-09,2026-03,Dismissal (despido),Lawyer C,103,3.68,2026-02-23,2026-03-23,10,False,True,8.8,True
+C-0166,2026-03-09,2026-03,Wage claim (reclamación de cantidad),Lawyer A (partner),67,3.59,,,,False,False,9.0,True
+C-0023,2026-03-09,2026-03,Dismissal (despido),Lawyer B,92,3.13,2026-02-16,2026-03-16,5,False,True,8.0,True
+C-0024,2026-03-10,2026-03,Change of working conditions,Lawyer C,95,2.88,,,,False,False,9.7,True
+C-0016,2026-03-11,2026-03,Dismissal (despido),Lawyer A (partner),31,1.52,2026-02-27,2026-03-27,12,False,True,10.5,True
+C-0053,2026-03-11,2026-03,Change of working conditions,Lawyer B,133,4.01,,,,False,False,14.5,True
+C-0044,2026-03-12,2026-03,Dismissal (despido),Lawyer A (partner),89,2.6,2026-03-09,2026-04-07,17,False,False,6.5,True
+C-0005,2026-03-12,2026-03,Change of working conditions,Lawyer A (partner),64,2.53,,,,False,False,8.5,True
+C-0060,2026-03-16,2026-03,Dismissal (despido),Lawyer B,36,2.58,2026-03-13,2026-04-13,19,False,True,10.4,True
+C-0229,2026-03-16,2026-03,Dismissal (despido),Lawyer C,77,3.06,2026-02-17,2026-03-17,1,True,False,9.2,True
+C-0142,2026-03-16,2026-03,Dismissal (despido),Lawyer C,21,1.92,2026-03-06,2026-04-06,14,False,False,11.4,True
+C-0228,2026-03-16,2026-03,Dismissal (despido),Lawyer A (partner),76,3.63,2026-03-10,2026-04-08,16,False,False,7.2,True
+C-0018,2026-03-18,2026-03,Dismissal (despido),Lawyer B,60,2.88,2026-03-09,2026-04-07,13,False,True,7.9,True
+C-0169,2026-03-18,2026-03,Dismissal (despido),Lawyer C,66,3.25,2026-03-13,2026-04-13,17,False,False,9.1,True
+C-0196,2026-03-19,2026-03,Change of working conditions,Lawyer B,43,2.32,,,,False,False,8.5,True
+C-0140,2026-03-23,2026-03,Wage claim (reclamación de cantidad),Lawyer A (partner),75,3.56,,,,False,False,3.9,True
+C-0119,2026-03-23,2026-03,Dismissal (despido),Lawyer C,39,1.68,2026-03-05,2026-04-02,8,False,False,7.5,True
+C-0110,2026-03-24,2026-03,Dismissal (despido),Lawyer B,67,3.19,2026-03-03,2026-03-31,5,False,False,6.9,True
+C-0043,2026-03-24,2026-03,Change of working conditions,Lawyer B,69,2.86,,,,False,True,13.2,True
+C-0105,2026-03-25,2026-03,Wage claim (reclamación de cantidad),Lawyer C,102,3.9,,,,False,False,10.4,True
+C-0187,2026-03-25,2026-03,Dismissal (despido),Lawyer C,69,3.02,2026-03-04,2026-04-01,5,False,False,5.7,True
+C-0011,2026-03-25,2026-03,Dismissal (despido),Lawyer A (partner),96,3.69,2026-03-03,2026-03-31,4,True,True,9.9,True
+C-0083,2026-03-26,2026-03,Dismissal (despido),Lawyer B,83,3.48,2026-03-13,2026-04-13,11,False,False,4.8,True
+C-0156,2026-03-27,2026-03,Other employment matters,Lawyer A (partner),78,3.21,,,,False,False,11.4,True
+C-0181,2026-03-27,2026-03,Dismissal (despido),Lawyer B,59,2.48,2026-03-25,2026-04-23,18,False,False,9.8,True
+C-0059,2026-03-27,2026-03,Wage claim (reclamación de cantidad),Lawyer B,67,3.71,,,,False,False,10.2,True
+C-0237,2026-03-30,2026-03,Dismissal (despido),Lawyer B,80,2.8,2026-03-25,2026-04-23,17,False,True,9.0,True
+C-0009,2026-03-31,2026-03,Dismissal (despido),Lawyer A (partner),89,3.72,2026-03-24,2026-04-22,15,False,False,5.5,True
+C-0118,2026-03-31,2026-03,Dismissal (despido),Lawyer A (partner),78,3.96,2026-03-17,2026-04-15,10,False,False,8.1,True
+C-0077,2026-04-01,2026-04,Other employment matters,Lawyer C,78,2.8,,,,False,False,8.5,True
+C-0153,2026-04-01,2026-04,Other employment matters,Lawyer A (partner),39,2.14,,,,False,False,3.0,True
+C-0122,2026-04-03,2026-04,Other employment matters,Lawyer A (partner),75,2.5,,,,False,True,9.8,True
+C-0184,2026-04-06,2026-04,Dismissal (despido),Lawyer A (partner),94,3.01,2026-03-26,2026-04-24,14,False,False,7.2,True
+C-0213,2026-04-06,2026-04,Wage claim (reclamación de cantidad),Lawyer B,70,3.09,,,,False,False,7.9,True
+C-0139,2026-04-06,2026-04,Dismissal (despido),Lawyer A (partner),120,3.76,2026-03-31,2026-04-29,17,False,False,10.0,True
+C-0030,2026-04-06,2026-04,Change of working conditions,Lawyer B,79,3.51,,,,False,False,17.7,True
+C-0209,2026-04-06,2026-04,Dismissal (despido),Lawyer B,81,3.48,2026-03-09,2026-04-07,1,True,False,8.1,True
+C-0101,2026-04-08,2026-04,Other employment matters,Lawyer B,57,2.51,,,,False,False,10.9,True
+C-0188,2026-04-09,2026-04,Change of working conditions,Lawyer B,37,2.24,,,,False,False,7.7,True
+C-0163,2026-04-20,2026-04,Other employment matters,Lawyer A (partner),53,2.01,,,,False,False,14.2,True
+C-0200,2026-04-20,2026-04,Dismissal (despido),Lawyer B,76,3.45,2026-04-15,2026-05-14,17,False,False,12.6,True
+C-0084,2026-04-22,2026-04,Change of working conditions,Lawyer C,71,2.79,,,,False,False,11.1,True
+C-0241,2026-04-23,2026-04,Dismissal (despido),Lawyer C,71,2.94,2026-04-08,2026-05-07,9,False,False,3.0,True
+C-0098,2026-04-27,2026-04,Wage claim (reclamación de cantidad),Lawyer A (partner),102,3.41,,,,False,False,8.9,True
+C-0222,2026-04-27,2026-04,Other employment matters,Lawyer B,86,2.97,,,,False,False,5.3,True
+C-0195,2026-04-30,2026-04,Change of working conditions,Lawyer C,113,4.24,,,,False,False,3.4,True
+C-0129,2026-04-30,2026-04,Other employment matters,Lawyer C,51,2.22,,,,False,False,11.3,True
+C-0109,2026-05-04,2026-05,Wage claim (reclamación de cantidad),Lawyer B,83,2.65,,,,False,False,9.3,True
+C-0152,2026-05-04,2026-05,Dismissal (despido),Lawyer C,63,2.29,2026-04-30,2026-05-29,19,False,False,7.9,True
+C-0137,2026-05-05,2026-05,Dismissal (despido),Lawyer C,131,4.54,2026-04-10,2026-05-11,4,True,False,8.6,True
+C-0103,2026-05-07,2026-05,Dismissal (despido),Lawyer B,76,3.67,2026-04-21,2026-05-20,9,False,False,8.8,True
+C-0066,2026-05-08,2026-05,Dismissal (despido),Lawyer B,38,2.02,2026-04-27,2026-05-26,12,False,False,10.7,True
+C-0031,2026-05-11,2026-05,Dismissal (despido),Lawyer C,40,1.35,2026-04-14,2026-05-13,2,True,False,6.6,True
+C-0219,2026-05-11,2026-05,Wage claim (reclamación de cantidad),Lawyer C,84,3.09,,,,False,False,12.0,True
+C-0239,2026-05-11,2026-05,Dismissal (despido),Lawyer C,67,2.78,2026-05-07,2026-06-04,18,False,False,8.2,True
+C-0029,2026-05-13,2026-05,Other employment matters,Lawyer A (partner),89,3.34,,,,False,False,6.0,True
+C-0091,2026-05-13,2026-05,Dismissal (despido),Lawyer B,25,1.47,2026-05-08,2026-06-05,17,False,False,11.4,True
+C-0210,2026-05-14,2026-05,Dismissal (despido),Lawyer B,55,2.92,2026-05-05,2026-06-02,13,False,False,12.9,True
+C-0054,2026-05-15,2026-05,Dismissal (despido),Lawyer A (partner),157,4.66,2026-04-30,2026-05-29,10,False,False,14.2,True
+C-0141,2026-05-15,2026-05,Dismissal (despido),Lawyer C,69,2.56,2026-04-17,2026-05-18,1,True,False,3.9,True
+C-0185,2026-05-15,2026-05,Change of working conditions,Lawyer A (partner),78,2.75,,,,False,False,9.2,True
+C-0125,2026-05-18,2026-05,Other employment matters,Lawyer A (partner),91,4.27,,,,False,False,6.5,True
+C-0159,2026-05-18,2026-05,Change of working conditions,Lawyer C,58,2.29,,,,False,False,8.1,True
+C-0208,2026-05-18,2026-05,Dismissal (despido),Lawyer A (partner),83,3.46,2026-05-04,2026-06-01,10,False,False,11.2,True
+C-0051,2026-05-18,2026-05,Wage claim (reclamación de cantidad),Lawyer B,65,2.4,,,,False,False,15.6,True
+C-0234,2026-05-18,2026-05,Dismissal (despido),Lawyer A (partner),85,2.89,2026-05-07,2026-06-04,13,False,False,6.6,True
+C-0146,2026-05-21,2026-05,Other employment matters,Lawyer A (partner),93,4.12,,,,False,False,7.7,True
+C-0114,2026-05-21,2026-05,Wage claim (reclamación de cantidad),Lawyer A (partner),56,2.78,,,,False,False,10.9,True
+C-0199,2026-05-25,2026-05,Change of working conditions,Lawyer A (partner),87,2.91,,,,False,False,11.8,True
+C-0230,2026-05-25,2026-05,Other employment matters,Lawyer C,57,2.07,,,,False,False,11.0,True
+C-0155,2026-05-26,2026-05,Dismissal (despido),Lawyer A (partner),36,2.28,2026-05-25,2026-06-22,19,False,False,10.6,True
+C-0106,2026-05-27,2026-05,Wage claim (reclamación de cantidad),Lawyer A (partner),98,2.92,,,,False,True,3.0,True
+C-0047,2026-06-04,2026-06,Dismissal (despido),Lawyer B,110,3.89,2026-05-18,2026-06-15,7,False,False,8.3,True
+C-0120,2026-06-08,2026-06,Dismissal (despido),Lawyer C,67,3.01,2026-06-04,2026-07-02,18,False,False,6.7,True
+C-0092,2026-06-09,2026-06,Dismissal (despido),Lawyer C,28,2.06,2026-05-13,2026-06-10,1,True,False,10.4,True
+C-0251,2026-06-09,2026-06,Wage claim (reclamación de cantidad),Lawyer B,69,2.37,,,,False,False,10.1,True
+C-0190,2026-06-09,2026-06,Dismissal (despido),Lawyer A (partner),71,2.85,2026-06-03,2026-07-01,16,False,False,7.0,True
+C-0033,2026-06-09,2026-06,Dismissal (despido),Lawyer A (partner),65,2.41,2026-06-01,2026-06-29,14,False,False,8.8,True
+C-0191,2026-06-10,2026-06,Change of working conditions,Lawyer A (partner),84,2.69,,,,False,False,9.3,True
+C-0111,2026-06-10,2026-06,Change of working conditions,Lawyer A (partner),96,4.25,,,,False,False,6.3,True
+C-0143,2026-06-12,2026-06,Dismissal (despido),Lawyer A (partner),78,2.86,2026-05-20,2026-06-17,3,True,False,10.0,True
+C-0171,2026-06-15,2026-06,Dismissal (despido),Lawyer A (partner),102,3.7,2026-05-26,2026-06-23,6,False,False,8.0,True
+C-0096,2026-06-15,2026-06,Dismissal (despido),Lawyer A (partner),60,3.15,2026-05-26,2026-06-23,6,False,False,8.6,True
+C-0198,2026-06-15,2026-06,Dismissal (despido),Lawyer A (partner),70,3.13,2026-06-11,2026-07-09,18,False,False,9.9,True
+C-0168,2026-06-15,2026-06,Dismissal (despido),Lawyer B,47,1.87,2026-06-10,2026-07-08,17,False,False,3.6,True
+C-0032,2026-06-17,2026-06,Change of working conditions,Lawyer A (partner),51,2.42,,,,False,False,9.5,True
+C-0007,2026-06-18,2026-06,Dismissal (despido),Lawyer A (partner),82,4.11,2026-06-15,2026-07-13,17,False,False,7.5,True
+C-0004,2026-06-18,2026-06,Dismissal (despido),Lawyer C,44,2.45,2026-06-05,2026-07-03,11,False,True,11.6,True
+C-0025,2026-06-18,2026-06,Change of working conditions,Lawyer B,26,1.88,,,,False,False,9.7,True
+C-0136,2026-06-19,2026-06,Dismissal (despido),Lawyer C,36,2.33,2026-05-27,2026-06-24,3,True,False,4.5,True
+C-0248,2026-06-22,2026-06,Change of working conditions,Lawyer A (partner),35,1.31,,,,False,False,6.0,True
+C-0203,2026-06-23,2026-06,Dismissal (despido),Lawyer B,111,3.78,2026-06-22,2026-07-20,19,False,False,9.0,True
+C-0102,2026-06-25,2026-06,Dismissal (despido),Lawyer A (partner),59,3.1,2026-06-19,2026-07-17,16,False,False,16.8,True
+C-0015,2026-06-25,2026-06,Wage claim (reclamación de cantidad),Lawyer B,93,3.39,,,,False,False,11.6,True
+C-0178,2026-06-29,2026-06,Wage claim (reclamación de cantidad),Lawyer A (partner),60,3.27,,,,False,False,8.0,True
+C-0226,2026-06-29,2026-06,Dismissal (despido),Lawyer B,68,2.47,2026-06-23,2026-07-21,16,False,False,13.3,True
+C-0062,2026-06-30,2026-06,Change of working conditions,Lawyer A (partner),71,2.86,,,,False,False,8.2,True
+C-0046,2026-07-01,2026-07,Change of working conditions,Lawyer B,70,2.76,,,,False,False,12.0,True
+C-0082,2026-07-03,2026-07,Change of working conditions,Lawyer A (partner),109,3.28,,,,False,False,4.2,True
+C-0048,2026-07-06,2026-07,Dismissal (despido),Lawyer C,75,2.64,2026-06-19,2026-07-17,9,False,False,9.7,True
+C-0055,2026-07-06,2026-07,Dismissal (despido),Lawyer A (partner),40,2.1,2026-06-10,2026-07-08,2,True,False,7.9,True
+C-0162,2026-07-08,2026-07,Change of working conditions,Lawyer B,92,3.75,,,,False,True,3.6,True
+C-0117,2026-07-13,2026-07,Dismissal (despido),Lawyer B,39,2.46,2026-07-09,2026-08-06,18,False,False,10.2,True
+C-0246,2026-07-14,2026-07,Dismissal (despido),Lawyer A (partner),59,2.57,2026-07-07,2026-08-04,15,False,False,6.0,True
+C-0133,2026-07-15,2026-07,Wage claim (reclamación de cantidad),Lawyer C,78,2.9,,,,False,True,7.4,True
+C-0180,2026-07-17,2026-07,Other employment matters,Lawyer C,165,5.67,,,,False,False,11.9,True
+C-0006,2026-07-20,2026-07,Wage claim (reclamación de cantidad),Lawyer A (partner),57,2.48,,,,False,False,10.1,True
+C-0022,2026-07-20,2026-07,Dismissal (despido),Lawyer B,81,2.86,2026-07-07,2026-08-04,11,False,False,7.9,True
+C-0050,2026-07-20,2026-07,Dismissal (despido),Lawyer C,79,3.66,2026-06-29,2026-07-27,5,False,False,7.0,True
+C-0207,2026-07-20,2026-07,Dismissal (despido),Lawyer C,40,1.78,2026-06-30,2026-07-28,6,False,False,4.7,True
+C-0204,2026-07-21,2026-07,Dismissal (despido),Lawyer A (partner),118,4.2,2026-06-29,2026-07-27,4,True,False,8.7,True
+C-0065,2026-07-22,2026-07,Wage claim (reclamación de cantidad),Lawyer C,121,3.61,,,,False,False,8.0,True
+C-0176,2026-07-24,2026-07,Dismissal (despido),Lawyer B,66,3.34,2026-07-14,2026-08-11,12,False,False,10.2,True
+C-0233,2026-07-27,2026-07,Dismissal (despido),Lawyer A (partner),99,4.17,2026-07-17,2026-08-14,14,False,False,10.8,True
+C-0194,2026-07-27,2026-07,Wage claim (reclamación de cantidad),Lawyer B,86,3.1,,,,False,False,12.5,True
+C-0080,2026-07-27,2026-07,Change of working conditions,Lawyer B,95,3.91,,,,False,True,16.0,True
+C-0215,2026-07-30,2026-07,Dismissal (despido),Lawyer C,20,1.28,2026-07-06,2026-08-03,2,True,False,8.2,True
+C-0216,2026-08-03,2026-08,Dismissal (despido),Lawyer A (partner),59,2.92,2026-07-24,2026-08-21,14,False,False,10.2,True
+C-0089,2026-08-03,2026-08,Other employment matters,Lawyer C,61,2.8,,,,False,False,13.0,True
+C-0108,2026-08-03,2026-08,Dismissal (despido),Lawyer A (partner),15,1.36,2026-07-29,2026-08-26,17,False,False,10.3,True
+C-0217,2026-08-04,2026-08,Wage claim (reclamación de cantidad),Lawyer A (partner),88,2.56,,,,False,False,3.0,True
+C-0028,2026-08-05,2026-08,Dismissal (despido),Lawyer B,34,1.79,2026-08-03,2026-08-31,18,False,False,7.8,True
+C-0021,2026-08-07,2026-08,Wage claim (reclamación de cantidad),Lawyer C,19,1.1,,,,False,True,6.0,True
+C-0061,2026-08-10,2026-08,Dismissal (despido),Lawyer C,97,3.81,2026-08-06,2026-09-03,18,False,False,7.6,True
+C-0220,2026-08-10,2026-08,Wage claim (reclamación de cantidad),Lawyer A (partner),53,2.85,,,,False,False,6.1,True
+C-0064,2026-08-10,2026-08,Wage claim (reclamación de cantidad),Lawyer C,78,3.0,,,,False,False,10.0,True
+C-0097,2026-08-10,2026-08,Wage claim (reclamación de cantidad),Lawyer A (partner),128,5.23,,,,False,False,9.5,True
+C-0224,2026-08-13,2026-08,Change of working conditions,Lawyer C,74,3.21,,,,False,False,10.3,True
+C-0134,2026-08-13,2026-08,Dismissal (despido),Lawyer B,110,3.53,2026-07-20,2026-08-17,2,True,False,13.8,True
+C-0244,2026-08-13,2026-08,Wage claim (reclamación de cantidad),Lawyer A (partner),78,2.93,,,,False,False,9.3,True
+C-0212,2026-08-20,2026-08,Dismissal (despido),Lawyer C,94,3.53,2026-08-10,2026-09-07,12,False,False,10.9,True
+C-0074,2026-08-24,2026-08,Wage claim (reclamación de cantidad),Lawyer A (partner),82,3.9,,,,False,False,7.2,True
+C-0214,2026-08-25,2026-08,Wage claim (reclamación de cantidad),Lawyer C,81,2.73,,,,False,False,7.5,True
+C-0192,2026-08-26,2026-08,Change of working conditions,Lawyer A (partner),65,3.46,,,,False,False,15.2,True
+C-0148,2026-08-27,2026-08,Dismissal (despido),Lawyer B,46,1.42,2026-08-25,2026-09-22,18,False,True,6.3,True
+C-0247,2026-08-31,2026-08,Other employment matters,Lawyer C,143,5.5,,,,False,True,7.9,True
+C-0236,2026-08-31,2026-08,Wage claim (reclamación de cantidad),Lawyer B,62,2.79,,,,False,False,12.4,True
+C-0218,2026-08-31,2026-08,Dismissal (despido),Lawyer C,69,3.34,2026-08-24,2026-09-21,15,False,False,9.6,True
+C-0242,2026-08-31,2026-08,Wage claim (reclamación de cantidad),Lawyer B,15,1.36,,,,False,False,11.1,True
+C-0039,2026-08-31,2026-08,Dismissal (despido),Lawyer C,78,3.67,2026-08-28,2026-09-25,19,False,False,12.3,True
+C-0205,2026-09-02,2026-09,Other employment matters,Lawyer B,29,1.82,,,,False,True,11.8,True
+C-0027,2026-09-03,2026-09,Dismissal (despido),Lawyer C,76,3.64,2026-08-24,2026-09-21,12,False,False,10.1,True
+C-0243,2026-09-04,2026-09,Dismissal (despido),Lawyer A (partner),58,3.06,2026-09-02,2026-09-30,18,False,False,9.6,True
+C-0045,2026-09-07,2026-09,Other employment matters,Lawyer C,43,2.14,,,,False,False,5.0,True
+C-0075,2026-09-07,2026-09,Dismissal (despido),Lawyer A (partner),87,2.74,2026-08-18,2026-09-15,6,False,False,11.5,True
+C-0040,2026-09-08,2026-09,Wage claim (reclamación de cantidad),Lawyer A (partner),82,3.86,,,,False,False,5.3,True
+C-0002,2026-09-09,2026-09,Wage claim (reclamación de cantidad),Lawyer A (partner),30,2.0,,,,False,False,8.9,True
+C-0150,2026-09-10,2026-09,Dismissal (despido),Lawyer B,40,1.84,2026-09-08,2026-10-06,18,False,False,8.3,True
+C-0165,2026-09-10,2026-09,Dismissal (despido),Lawyer A (partner),37,2.28,2026-09-07,2026-10-05,17,False,False,5.1,True
+C-0128,2026-09-10,2026-09,Dismissal (despido),Lawyer C,77,2.42,2026-09-03,2026-10-01,15,False,False,12.8,True
+C-0252,2026-09-11,2026-09,Dismissal (despido),Lawyer A (partner),65,3.44,2026-09-07,2026-10-05,16,False,False,8.2,True
+C-0135,2026-09-11,2026-09,Dismissal (despido),Lawyer C,57,1.85,2026-08-19,2026-09-16,3,True,False,8.1,True
+C-0063,2026-09-11,2026-09,Wage claim (reclamación de cantidad),Lawyer A (partner),74,3.64,,,,False,False,8.3,True
+C-0013,2026-09-11,2026-09,Change of working conditions,Lawyer A (partner),61,3.32,,,,False,False,11.9,True
+C-0235,2026-09-14,2026-09,Dismissal (despido),Lawyer C,109,4.26,2026-09-07,2026-10-05,15,False,False,5.5,True
+C-0145,2026-09-16,2026-09,Wage claim (reclamación de cantidad),Lawyer B,88,3.9,,,,False,False,7.7,True
+C-0232,2026-09-17,2026-09,Wage claim (reclamación de cantidad),Lawyer B,50,2.94,,,,False,True,10.5,True
+C-0090,2026-09-21,2026-09,Wage claim (reclamación de cantidad),Lawyer C,67,3.42,,,,False,False,6.5,True
+C-0112,2026-09-21,2026-09,Wage claim (reclamación de cantidad),Lawyer C,64,3.36,,,,False,False,13.4,True
+C-0202,2026-09-25,2026-09,Dismissal (despido),Lawyer C,18,1.83,2026-09-04,2026-10-02,5,False,False,5.5,True
+C-0058,2026-09-29,2026-09,Wage claim (reclamación de cantidad),Lawyer B,71,2.98,,,,False,False,9.9,True
+C-0116,2026-10-05,2026-10,Dismissal (despido),Lawyer A (partner),77,3.05,2026-09-10,2026-10-08,3,True,False,8.5,True
+C-0003,2026-10-05,2026-10,Dismissal (despido),Lawyer C,96,3.91,2026-09-22,2026-10-21,11,False,False,12.4,True
+C-0067,2026-10-08,2026-10,Dismissal (despido),Lawyer B,105,4.0,2026-09-24,2026-10-23,10,False,False,10.3,True
+C-0221,2026-10-09,2026-10,Dismissal (despido),Lawyer A (partner),90,3.49,2026-09-24,2026-10-23,9,False,False,6.4,True
+C-0014,2026-10-09,2026-10,Wage claim (reclamación de cantidad),Lawyer A (partner),59,2.74,,,,False,False,11.1,True
+C-0132,2026-10-12,2026-10,Dismissal (despido),Lawyer A (partner),77,2.88,2026-10-07,2026-11-06,18,False,False,9.1,True
+C-0240,2026-10-12,2026-10,Dismissal (despido),Lawyer A (partner),49,2.98,2026-09-28,2026-10-27,11,False,False,9.2,True
+C-0126,2026-10-13,2026-10,Dismissal (despido),Lawyer B,77,3.77,2026-10-07,2026-11-06,17,False,False,14.5,True
+C-0095,2026-10-15,2026-10,Dismissal (despido),Lawyer A (partner),80,3.73,2026-09-29,2026-10-28,9,False,False,4.6,True
+C-0094,2026-10-19,2026-10,Change of working conditions,Lawyer B,37,1.86,,,,False,False,8.4,True
+C-0231,2026-10-19,2026-10,Wage claim (reclamación de cantidad),Lawyer A (partner),61,2.49,,,,False,False,11.4,True
+C-0104,2026-10-20,2026-10,Dismissal (despido),Lawyer A (partner),64,2.49,2026-10-13,2026-11-11,15,False,False,11.0,True
+C-0008,2026-10-27,2026-10,Dismissal (despido),Lawyer C,88,3.85,2026-10-15,2026-11-13,12,False,False,6.5,True
+C-0223,2026-10-30,2026-10,Wage claim (reclamación de cantidad),Lawyer C,63,2.82,,,,False,False,4.9,True
+C-0154,2026-10-30,2026-10,Dismissal (despido),Lawyer A (partner),42,2.83,2026-10-16,2026-11-16,10,False,False,11.3,True
+C-0056,2026-11-02,2026-11,Wage claim (reclamación de cantidad),Lawyer A (partner),65,2.28,,,,False,True,8.2,True
+C-0100,2026-11-02,2026-11,Dismissal (despido),Lawyer A (partner),61,3.5,2026-10-29,2026-11-27,19,False,False,6.1,True
+C-0017,2026-11-02,2026-11,Other employment matters,Lawyer B,90,3.28,,,,False,False,10.9,True
+C-0172,2026-11-03,2026-11,Dismissal (despido),Lawyer B,63,2.54,2026-10-19,2026-11-17,10,False,False,7.5,True
+C-0072,2026-11-05,2026-11,Change of working conditions,Lawyer B,70,2.46,,,,False,True,9.9,True
+C-0173,2026-11-09,2026-11,Change of working conditions,Lawyer A (partner),79,3.01,,,,False,False,9.8,True
+C-0211,2026-11-11,2026-11,Dismissal (despido),Lawyer C,66,2.99,2026-11-06,2026-12-04,17,False,False,9.4,True
+C-0073,2026-11-11,2026-11,Change of working conditions,Lawyer C,104,4.04,,,,False,False,9.9,True
+C-0041,2026-11-11,2026-11,Wage claim (reclamación de cantidad),Lawyer A (partner),119,4.86,,,,False,False,7.9,True
+C-0177,2026-11-12,2026-11,Wage claim (reclamación de cantidad),Lawyer B,36,1.95,,,,False,False,6.3,True
+C-0037,2026-11-13,2026-11,Dismissal (despido),Lawyer C,68,2.64,2026-11-09,2026-12-09,16,False,True,5.3,True
+C-0189,2026-11-13,2026-11,Other employment matters,Lawyer C,15,1.0,,,,False,False,7.3,True
+C-0078,2026-11-16,2026-11,Dismissal (despido),Lawyer A (partner),99,3.25,2026-11-11,2026-12-11,17,False,False,13.4,True
+C-0071,2026-11-16,2026-11,Dismissal (despido),Lawyer A (partner),54,3.15,2026-10-19,2026-11-17,1,True,False,6.9,True
+C-0201,2026-11-20,2026-11,Dismissal (despido),Lawyer A (partner),59,2.81,2026-11-10,2026-12-10,12,False,False,10.1,True
+C-0099,2026-11-20,2026-11,Dismissal (despido),Lawyer C,44,1.66,2026-11-10,2026-12-10,12,False,False,5.6,True
+C-0035,2026-11-23,2026-11,Other employment matters,Lawyer C,41,1.93,,,,False,False,6.5,True
+C-0124,2026-11-25,2026-11,Dismissal (despido),Lawyer B,80,2.24,2026-11-04,2026-12-02,5,False,False,8.1,True
+C-0127,2026-11-25,2026-11,Dismissal (despido),Lawyer B,20,1.19,2026-11-11,2026-12-11,10,False,False,11.4,True
+C-0161,2026-11-25,2026-11,Dismissal (despido),Lawyer C,95,3.83,2026-11-20,2026-12-22,17,False,False,10.9,True
+C-0081,2026-11-26,2026-11,Dismissal (despido),Lawyer A (partner),63,1.97,2026-11-12,2026-12-14,10,False,False,9.3,True
+C-0245,2026-11-27,2026-11,Change of working conditions,Lawyer A (partner),70,3.54,,,,False,False,4.7,True
+C-0113,2026-11-27,2026-11,Dismissal (despido),Lawyer B,73,3.13,2026-11-13,2026-12-15,10,False,False,6.2,True
+C-0085,2026-11-30,2026-11,Wage claim (reclamación de cantidad),Lawyer A (partner),74,3.35,,,,False,False,10.6,True

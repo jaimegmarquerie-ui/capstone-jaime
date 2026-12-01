@@ -1,0 +1,41 @@
+inquiry_id,received_date,channel,text,expected_category,dismissal_date_in_text,synthetic
+Q-021,2026-11-02,WhatsApp,¿Me podéis decir cuánto cobráis por una consulta?,other,,True
+Q-002,2026-11-03,web form,Me han cambiado el horario de mañana a noche sin preguntarme. ¿Es legal?,working_conditions,,True
+Q-024,2026-11-04,WhatsApp,Me deben el finiquito desde que terminé el contrato. ¿Qué plazo tengo?,wage_claim,,True
+Q-029,2026-11-04,web form,"Buenas, el 14/10/2026 me entregaron una carta de despido disciplinario. Llevo 10 años en la empresa.",dismissal,2026-10-14,True
+Q-013,2026-11-04,email,Me han echado del trabajo el 29/10/2026 sin explicación. ¿Tengo derecho a indemnización?,dismissal,2026-10-29,True
+Q-011,2026-11-04,WhatsApp,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-031,2026-11-05,WhatsApp,Tengo una duda sobre mi contrato de prácticas.,other,,True
+Q-040,2026-11-06,WhatsApp,"Hola, me despidieron el 19/10/2026 por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",dismissal,2026-10-19,True
+Q-010,2026-11-07,email,Quería información sobre una baja por maternidad y mis derechos.,other,,True
+Q-006,2026-11-07,WhatsApp,Me deben el finiquito desde que terminé el contrato. ¿Qué plazo tengo?,wage_claim,,True
+Q-004,2026-11-07,email,La empresa me debe las dos últimas nóminas y la paga extra. ¿Cómo lo reclamo?,wage_claim,,True
+Q-027,2026-11-07,WhatsApp,"Buenas, el 16/10/2026 me entregaron una carta de despido disciplinario. Llevo 14 años en la empresa.",dismissal,2026-10-16,True
+Q-008,2026-11-07,WhatsApp,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-018,2026-11-08,WhatsApp,"Buenas, el 15/10/2026 me entregaron una carta de despido disciplinario. Llevo 9 años en la empresa.",dismissal,2026-10-15,True
+Q-007,2026-11-09,WhatsApp,"Buenas, el 22/10/2026 me entregaron una carta de despido disciplinario. Llevo 1 años en la empresa.",dismissal,2026-10-22,True
+Q-015,2026-11-10,web form,¿Me podéis decir cuánto cobráis por una consulta?,other,,True
+Q-003,2026-11-10,web form,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-016,2026-11-11,WhatsApp,"Buenas, el 05/11/2026 me entregaron una carta de despido disciplinario. Llevo 1 años en la empresa.",dismissal,2026-11-05,True
+Q-034,2026-11-12,email,"Buenas, el 11/11/2026 me entregaron una carta de despido disciplinario. Llevo 5 años en la empresa.",dismissal,2026-11-11,True
+Q-019,2026-11-12,web form,"Hola, me despidieron el 06/11/2026 por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",dismissal,2026-11-06,True
+Q-012,2026-11-12,email,"Hola, me despidieron el 29/10/2026 por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",dismissal,2026-10-29,True
+Q-025,2026-11-13,email,Me han cambiado el horario de mañana a noche sin preguntarme. ¿Es legal?,working_conditions,,True
+Q-033,2026-11-13,web form,"Buenas, el 12/11/2026 me entregaron una carta de despido disciplinario. Llevo 3 años en la empresa.",dismissal,2026-11-12,True
+Q-035,2026-11-14,email,"Buenas, el 21/10/2026 me entregaron una carta de despido disciplinario. Llevo 2 años en la empresa.",dismissal,2026-10-21,True
+Q-001,2026-11-14,web form,La empresa me debe las dos últimas nóminas y la paga extra. ¿Cómo lo reclamo?,wage_claim,,True
+Q-005,2026-11-14,WhatsApp,"Buenas, el 29/10/2026 me entregaron una carta de despido disciplinario. Llevo 7 años en la empresa.",dismissal,2026-10-29,True
+Q-030,2026-11-15,web form,Tengo una duda sobre mi contrato de prácticas.,other,,True
+Q-017,2026-11-15,web form,"Hola, me despidieron el 05/11/2026 por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",dismissal,2026-11-05,True
+Q-036,2026-11-16,email,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-026,2026-11-18,email,"Buenas, el 09/11/2026 me entregaron una carta de despido disciplinario. Llevo 2 años en la empresa.",dismissal,2026-11-09,True
+Q-028,2026-11-21,WhatsApp,No me han pagado las horas extra de los últimos meses. Trabajo en hostelería.,wage_claim,,True
+Q-023,2026-11-21,email,"Buenas, el 18/11/2026 me entregaron una carta de despido disciplinario. Llevo 1 años en la empresa.",dismissal,2026-11-18,True
+Q-038,2026-11-22,web form,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-014,2026-11-24,email,"Buenas, el 19/11/2026 me entregaron una carta de despido disciplinario. Llevo 5 años en la empresa.",dismissal,2026-11-19,True
+Q-009,2026-11-25,WhatsApp,"Hola, me despidieron el 23/11/2026 por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",dismissal,2026-11-23,True
+Q-037,2026-11-25,email,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-020,2026-11-25,WhatsApp,Quieren trasladarme a otra ciudad a 200 km. ¿Puedo negarme?,working_conditions,,True
+Q-022,2026-11-26,email,"Hola, me despidieron el 10/11/2026 por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",dismissal,2026-11-10,True
+Q-039,2026-11-26,email,La empresa me debe las dos últimas nóminas y la paga extra. ¿Cómo lo reclamo?,wage_claim,,True
+Q-032,2026-11-27,WhatsApp,La empresa me debe las dos últimas nóminas y la paga extra. ¿Cómo lo reclamo?,wage_claim,,True
