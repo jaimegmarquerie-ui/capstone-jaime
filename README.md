@@ -48,13 +48,18 @@ cp .env.example .env                                  # then fill in your own ke
 |---|---|
 | Synthetic data | `python scripts/generate_synthetic_data.py` |
 | Dashboard | Open `dashboard/dashboard.pbix` in Power BI Desktop (screenshot in `dashboard/`) |
-| n8n POC | Import `n8n/workflow.json` into n8n, add a Gemini credential, run with one inquiry |
-| LangSmith sample | `python langsmith/extract_and_verify.py` (offline test: `--mock`). Traces in the LangSmith project `capstone-round1` |
+| n8n POC | Import `n8n/workflow.json` into n8n (⋯ → Import from File) and click *Execute workflow*. Offline check of the same node code: `node n8n/run_workflow_offline.js` (output saved in `n8n/test_run_output.json`) |
+| LangSmith sample | `python langsmith/extract_and_verify.py` (offline test: `--mock`). Round 1 traces are in the LangSmith project `default` (screenshots in `langsmith/`) |
 
-## Round 1 checklist
+## Round 1 checklist (status at submission, 1 Dec 2026, 13:00)
 - [x] Research pack (`research/`)
-- [ ] Dashboard + documentation
-- [ ] n8n POC + documentation
-- [ ] LangSmith sample evidence (link or screenshots in `langsmith/langsmith_notes.md`)
+- [x] Dashboard: `dashboard/dashboard.pbix` + `screenshot_dashboard.png` + documentation (4 visuals, A–B–C)
+- [~] n8n POC: `workflow.json` (4 nodes) + documentation + offline run of the node code (`test_run_output.json`). **Pending:** run inside the n8n editor and screenshot.
+- [x] LangSmith sample: traced runs + 2 screenshots + notes (`langsmith/`)
 - [x] Cost and timeline (`cost_estimation/`)
 - [ ] `feedback/round1_decision.md` (after the instructor's feedback)
+
+## Honest limitations of this round
+- **The AI step is mocked in the LangSmith evidence and in the n8n workflow.** The Gemini API key returned HTTP 401 on 1 Dec (the key's Google Cloud project had been deleted; the new key was not active yet). The mocked step returns the output the AI is expected to produce; **the deterministic checks and the deadline calculation are real** and are what the system relies on. The real Gemini run is planned for Round 2.
+- The firm data is synthetic (seed 42); the public figures and court sanctions are real and sourced.
+- Regional/local holidays and the suspension of the deadline during conciliation are not modelled.

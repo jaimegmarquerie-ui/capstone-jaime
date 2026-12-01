@@ -1,0 +1,55 @@
+[
+  {
+    "id": "INQ-01",
+    "received_date": "2026-12-01",
+    "text": "Hola, me despidieron el 6 de noviembre por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?",
+    "category": "dismissal",
+    "dismissal_date": "2026-11-06",
+    "ai_step": "mock-llm",
+    "filing_deadline": "2026-12-04",
+    "business_days_left": 3,
+    "urgency": "URGENT",
+    "documents_to_request": [
+      "Carta de despido",
+      "Contrato de trabajo",
+      "Últimas 3 nóminas",
+      "Informe de vida laboral"
+    ],
+    "draft_reply_for_lawyer_approval": "Hola, gracias por escribirnos. Para estudiar tu caso necesitamos: Carta de despido, Contrato de trabajo, Últimas 3 nóminas, Informe de vida laboral. Tu caso tiene un plazo legal muy corto: te llamaremos hoy. Este mensaje no es asesoramiento jurídico. Un abogado revisará tu consulta."
+  },
+  {
+    "id": "INQ-02",
+    "received_date": "2026-12-01",
+    "text": "Mi empresa me debe las horas extra de septiembre y octubre. ¿Puedo reclamarlas?",
+    "category": "wage_claim",
+    "dismissal_date": null,
+    "ai_step": "mock-llm",
+    "filing_deadline": null,
+    "business_days_left": null,
+    "urgency": "normal",
+    "documents_to_request": [
+      "Contrato de trabajo",
+      "Nóminas del periodo reclamado",
+      "Registro de jornada si existe"
+    ],
+    "draft_reply_for_lawyer_approval": "Hola, gracias por escribirnos. Para estudiar tu caso necesitamos: Contrato de trabajo, Nóminas del periodo reclamado, Registro de jornada si existe. Te contactaremos en 24-48 horas. Este mensaje no es asesoramiento jurídico. Un abogado revisará tu consulta."
+  },
+  {
+    "id": "INQ-03",
+    "received_date": "2026-12-01",
+    "text": "Me han echado del trabajo esta semana, no sé ni qué día pone la carta.",
+    "category": "dismissal",
+    "dismissal_date": null,
+    "ai_step": "mock-llm",
+    "filing_deadline": null,
+    "business_days_left": null,
+    "urgency": "URGENT: ask the dismissal date today",
+    "documents_to_request": [
+      "Carta de despido",
+      "Contrato de trabajo",
+      "Últimas 3 nóminas",
+      "Informe de vida laboral"
+    ],
+    "draft_reply_for_lawyer_approval": "Hola, gracias por escribirnos. Para estudiar tu caso necesitamos: Carta de despido, Contrato de trabajo, Últimas 3 nóminas, Informe de vida laboral. Tu caso tiene un plazo legal muy corto: te llamaremos hoy. Este mensaje no es asesoramiento jurídico. Un abogado revisará tu consulta."
+  }
+]
