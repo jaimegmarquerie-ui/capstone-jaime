@@ -170,22 +170,33 @@ def build_real_pipeline():
     return pipeline
 
 
-def build_mock_pipeline():
-    def pipeline(case_id: str) -> dict:
+def build_mock_pipeline(trace: bool = False):
+    """Offline pipeline. With trace=True the run is still sent to LangSmith, clearly tagged 'mock-llm'
+    (fallback only if the Gemini key fails: the AI step is simulated, the checks are real)."""
+    def _pipeline(case_id: str) -> dict:
         document = (CASES_DIR / f"{case_id}.txt").read_text(encoding="utf-8")
         extraction = mock_llm(case_id)
         result = verify(extraction, document)
         result["score"] = score_against_expected(case_id, extraction, result)
         return {"case_id": case_id, "extraction": extraction, "verification": result}
 
-    return pipeline
+    if not trace:
+        return _pipeline
+    from dotenv import load_dotenv
+    from langsmith import traceable
+    load_dotenv()
+    if not os.getenv("LANGSMITH_API_KEY"):
+        sys.exit("Missing LANGSMITH_API_KEY in .env.")
+    os.environ.setdefault("LANGSMITH_TRACING", "true")
+    return traceable(name="case_file_pipeline_MOCK_LLM", run_type="chain", tags=["round1", "mock-llm", "synthetic-data"])(_pipeline)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mock", action="store_true", help="offline test without API calls")
+    parser.add_argument("--trace", action="store_true", help="with --mock: send the simulated run to LangSmith (tagged mock-llm)")
     args = parser.parse_args()
-    pipeline = build_mock_pipeline() if args.mock else build_real_pipeline()
+    pipeline = build_mock_pipeline(trace=args.trace) if args.mock else build_real_pipeline()
 
     for case_id in sorted(EXPECTED):
         out = pipeline(case_id)
@@ -195,7 +206,7 @@ def main() -> None:
             mark = "🟢" if f["status"] == "green" else "🔴"
             page = f" (p. {f['page']})" if f.get("page", -1) not in (-1, 0, None) else ""
             print(f"  {mark} {name:24} {str(f['value']):24} {f['reason']}{page}")
-    if not args.mock:
+    if not args.mock or args.trace:
         print("\nOpen LangSmith → project", os.getenv("LANGSMITH_PROJECT", "default"), "to see the traces.")
 
 
