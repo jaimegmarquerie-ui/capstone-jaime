@@ -125,7 +125,7 @@ def build_real_pipeline():
         for model in models:
             for attempt in range(3):
                 try:
-                    r = requests.post(base.format(model), params={"key": api_key}, json=body, timeout=90)
+                    r = requests.post(base.format(model), params={"key": api_key}, json=body, timeout=int(os.getenv("LLM_TIMEOUT", "240")))
                 except requests.RequestException as exc:
                     errors.append(f"{model}: connection error {type(exc).__name__}")
                     break
