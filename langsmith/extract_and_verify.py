@@ -8,7 +8,7 @@ Usage:
     python langsmith/extract_and_verify.py --mock   # offline test, no API call, no tracing
 
 Environment (.env, never committed):
-    LLM_API_KEY (Gemini), LLM_MODEL (default gemini-2.5-flash)
+    LLM_API_KEY or GEMINI_API_KEY or GOOGLE_API_KEY; optional LLM_MODEL=model1,model2 (fallback order)
     LANGSMITH_API_KEY, LANGSMITH_TRACING=true, LANGSMITH_PROJECT=capstone-round1
 """
 
@@ -106,37 +106,47 @@ def build_real_pipeline():
     if not os.getenv("LANGSMITH_API_KEY"):
         sys.exit("Missing LANGSMITH_API_KEY in .env. The key itself is never printed.")
     os.environ.setdefault("LANGSMITH_TRACING", "true")
-    model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    # Fallback list: the first model that exists and answers is used (Project 3 used gemini-3.5-flash
+    # with gemini-3-flash-preview as backup). Override with LLM_MODEL=model1,model2 in .env.
+    models = [m.strip() for m in os.getenv("LLM_MODEL", "gemini-3.5-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",") if m.strip()]
+    base = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
+    headers = {"x-goog-api-key": api_key, "Content-Type": "application/json"}  # key in a header, never in the URL
 
-    @traceable(name="gemini_generate", run_type="llm",
-               metadata={"ls_provider": "google_genai", "ls_model_name": model})
+    @traceable(name="gemini_generate", run_type="llm", metadata={"ls_provider": "google_genai"})
     def call_llm(messages: list[dict]) -> dict:
+        import time
         body = {
             "systemInstruction": {"parts": [{"text": messages[0]["content"]}]},
             "contents": [{"role": "user", "parts": [{"text": messages[1]["content"]}]}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
         }
-        for attempt in range(3):
-            r = requests.post(url, params={"key": api_key}, json=body, timeout=90)
-            if r.status_code in (429, 503) and attempt < 2:
-                import time
-                time.sleep(20 * (attempt + 1))  # free tier: quota or high demand, wait and retry
-                continue
-            r.raise_for_status()
-            break
-        data = r.json()
-        text = data["candidates"][0]["content"]["parts"][0]["text"]
-        usage = data.get("usageMetadata", {})
-        return {
-            "choices": [{"message": {"role": "assistant", "content": text}}],
-            # shown as tokens in LangSmith
-            "usage_metadata": {
-                "input_tokens": usage.get("promptTokenCount", 0),
-                "output_tokens": usage.get("candidatesTokenCount", 0),
-                "total_tokens": usage.get("totalTokenCount", 0),
-            },
-        }
+        errors = []
+        for model in models:
+            for attempt in range(3):
+                try:
+                    r = requests.post(base.format(model), headers=headers, json=body, timeout=90)
+                except requests.RequestException as exc:
+                    errors.append(f"{model}: connection error {type(exc).__name__}")
+                    break
+                if r.status_code == 200:
+                    data = r.json()
+                    text = data["candidates"][0]["content"]["parts"][0]["text"]
+                    usage = data.get("usageMetadata", {})
+                    return {
+                        "model": model,
+                        "choices": [{"message": {"role": "assistant", "content": text}}],
+                        "usage_metadata": {
+                            "input_tokens": usage.get("promptTokenCount", 0),
+                            "output_tokens": usage.get("candidatesTokenCount", 0),
+                            "total_tokens": usage.get("totalTokenCount", 0),
+                        },
+                    }
+                if r.status_code in (429, 503) and attempt < 2:
+                    time.sleep(20 * (attempt + 1))  # free tier: quota or high demand
+                    continue
+                errors.append(f"{model}: HTTP {r.status_code}")  # no URL, no key in the message
+                break
+        raise RuntimeError("No Gemini model answered: " + "; ".join(errors))
 
     @traceable(name="ai_extract", run_type="chain")
     def ai_extract(case_id: str, document: str) -> dict:
