@@ -17,13 +17,19 @@
 
 **Tokens and cost:** the script sends the token counts of every Gemini call to LangSmith. If LangSmith does not show a cost for the Gemini model automatically, calculate it from the tokens: input tokens × $0.30 / 1M + output tokens × $2.50 / 1M (Gemini 2.5 Flash, paid tier).
 
-## Evidence
-- LangSmith project link: *(paste shared link)*
-- Screenshots: *(add `langsmith/screenshot_traces.png`, `langsmith/screenshot_trace_detail.png`)*
-- Results table (from the terminal):
+## Evidence (1 Dec 2026)
+**Run type: `--mock --trace`.** The Gemini call could not be made on 1 Dec: every request returned HTTP 401 (the API key belonged to a Google Cloud project that had been deleted; a new key in a new project was not yet active). The traced runs therefore use a **simulated AI step** (fixed extraction) with the **real deterministic checks**, and are tagged `mock-llm`. The real Gemini run is scheduled for Round 2.
 
-| Case | Green | Red | Flags | Field accuracy |
-|---|---|---|---|---|
-| case_01 | | | | |
-| case_02 | | | | |
-| case_03 | | | | |
+The 4 failed traces in the project are the real Gemini attempts that returned 401: failures are visible too, which is part of the observability story.
+
+| Screenshot | What it shows |
+|---|---|
+| `screenshot_traces.png` | Project overview: 6 succeeded / 4 failed traces, latency, cost $0.00 |
+| `screenshot_trace_detail.png` | case_02 output: `salary_mismatch` flag, 4 green / 1 red |
+
+Results (terminal):
+| Case | Green | Red | Flags |
+|---|---|---|---|
+| case_01 | 5 | 0 | none |
+| case_02 | 4 | 1 | salary_mismatch |
+| case_03 | 3 | 2 | missing_dismissal_date, missing_payslip |
