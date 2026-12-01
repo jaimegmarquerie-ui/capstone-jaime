@@ -108,7 +108,7 @@ def build_real_pipeline():
     os.environ.setdefault("LANGSMITH_TRACING", "true")
     # Fallback list: the first model that exists and answers is used (Project 3 used gemini-3.5-flash
     # with gemini-3-flash-preview as backup). Override with LLM_MODEL=model1,model2 in .env.
-    models = [m.strip() for m in os.getenv("LLM_MODEL", "gemini-4-hydrogen,gemini-3.5-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",") if m.strip()]
+    models = [m.strip() for m in os.getenv("LLM_MODEL", "gemini-3.8-flash,gemini-4-hydrogen,gemini-3.5-flash,gemini-flash-latest").split(",") if m.strip()]
     base = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
     # Google "AQ." keys are accepted as the ?key= parameter (as in Project 3), not in the x-goog-api-key header.
     # The URL is never printed: errors only show the model name and the HTTP status.
