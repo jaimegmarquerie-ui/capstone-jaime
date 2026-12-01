@@ -51,10 +51,10 @@ cp .env.example .env                                  # then fill in your own ke
 | n8n POC | Import `n8n/workflow.json` into n8n (⋯ → Import from File) and click *Execute workflow*. Offline check of the same node code: `node n8n/run_workflow_offline.js` (output saved in `n8n/test_run_output.json`) |
 | LangSmith sample | `python langsmith/extract_and_verify.py` (offline test: `--mock`). Round 1 traces are in the LangSmith project `default` (screenshots in `langsmith/`) |
 
-## Round 1 checklist (status at submission, 1 Dec 2026, 13:00)
+## Round 1 checklist (status on 1 Dec 2026)
 - [x] Research pack (`research/`)
 - [x] Dashboard: `dashboard/dashboard.pbix` + `screenshot_dashboard.png` + documentation (4 visuals, A–B–C)
-- [~] n8n POC: `workflow.json` (4 nodes) + documentation + offline run of the node code (`test_run_output.json`). **Pending:** run inside the n8n editor and screenshot.
+- [x] n8n POC: `workflow.json` (4 nodes) + documentation, executed in n8n Cloud on 1 Dec (screenshots `screenshot_workflow.png`, `screenshot_output.png`) + offline run of the same node code (`test_run_output.json`)
 - [x] LangSmith sample: traced runs + 2 screenshots + notes (`langsmith/`)
 - [x] Cost and timeline (`cost_estimation/`)
 - [ ] `feedback/round1_decision.md` (after the instructor's feedback)
