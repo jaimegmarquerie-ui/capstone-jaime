@@ -110,7 +110,8 @@ def build_real_pipeline():
     # with gemini-3-flash-preview as backup). Override with LLM_MODEL=model1,model2 in .env.
     models = [m.strip() for m in os.getenv("LLM_MODEL", "gemini-4-hydrogen,gemini-3.5-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",") if m.strip()]
     base = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
-    headers = {"x-goog-api-key": api_key, "Content-Type": "application/json"}  # key in a header, never in the URL
+    # Google "AQ." keys are accepted as the ?key= parameter (as in Project 3), not in the x-goog-api-key header.
+    # The URL is never printed: errors only show the model name and the HTTP status.
 
     @traceable(name="gemini_generate", run_type="llm", metadata={"ls_provider": "google_genai"})
     def call_llm(messages: list[dict]) -> dict:
@@ -124,7 +125,7 @@ def build_real_pipeline():
         for model in models:
             for attempt in range(3):
                 try:
-                    r = requests.post(base.format(model), headers=headers, json=body, timeout=90)
+                    r = requests.post(base.format(model), params={"key": api_key}, json=body, timeout=90)
                 except requests.RequestException as exc:
                     errors.append(f"{model}: connection error {type(exc).__name__}")
                     break
