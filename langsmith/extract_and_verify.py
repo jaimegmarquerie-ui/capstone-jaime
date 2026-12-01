@@ -99,10 +99,13 @@ def build_real_pipeline():
     from langsmith import traceable
 
     load_dotenv()
-    for var in ("LLM_API_KEY", "LANGSMITH_API_KEY"):
-        if not os.getenv(var):
-            sys.exit(f"Missing {var} in .env (see .env.example). The key itself is never printed.")
-    api_key = os.environ["LLM_API_KEY"]
+    # Accept the variable names used in earlier labs too (GEMINI_API_KEY / GOOGLE_API_KEY)
+    api_key = os.getenv("LLM_API_KEY") or os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    if not api_key:
+        sys.exit("Missing the Gemini key in .env (LLM_API_KEY, GEMINI_API_KEY or GOOGLE_API_KEY). The key itself is never printed.")
+    if not os.getenv("LANGSMITH_API_KEY"):
+        sys.exit("Missing LANGSMITH_API_KEY in .env. The key itself is never printed.")
+    os.environ.setdefault("LANGSMITH_TRACING", "true")
     model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
