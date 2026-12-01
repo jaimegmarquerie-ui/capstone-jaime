@@ -43,3 +43,14 @@ One page. Top row: cards (metrics 1, 2, 3). Middle: monthly preparation hours (l
 
 ## Limits
 The firm's figures are synthetic hypotheses that the pilot must measure. Public figures are national (CGPJ, surveys), not specific to one firm.
+
+## Built version (1 Dec 2026)
+`dashboard.pbix` + `screenshot_dashboard.png`. Four visuals (A–B–C):
+| Visual | Headline | Block |
+|---|---|---|
+| Card: avg `prep_hours_manual` = 2.91 | Each case takes ~2.9 hours of manual preparation | A – problem |
+| Line: sum of hours by `intake_month` | ~60 hours a month go into preparing case files | A – size |
+| Columns: count of cases by `business_days_left_at_intake` | 1 in 6 dismissals arrives with fewer than 5 business days left (22/134 = 16.4 %) | B – relevance |
+| Table: court sanctions | Spanish courts already fine lawyers for AI-invented citations | C – trust (real, sourced) |
+
+Notes: visuals 1–3 use **synthetic data** (`data/synthetic/`, seed 42); the table uses real public cases (`data/raw/`, URLs in the CSV). The first month in the line chart is partial, which explains the low starting point. Non-dismissal cases have no deadline and are not plotted in the column chart.
