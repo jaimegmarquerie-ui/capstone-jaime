@@ -1,0 +1,94 @@
+{
+  "name": "Lexora - inquiry triage POC (Round 1)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ],
+      "id": "manual-trigger"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Three synthetic inquiries (not real people)\nreturn [\n  { json: { id: 'INQ-01', received_date: '2026-12-01', text: 'Hola, me despidieron el 6 de noviembre por causas objetivas y no estoy de acuerdo. ¿Qué puedo hacer?' } },\n  { json: { id: 'INQ-02', received_date: '2026-12-01', text: 'Mi empresa me debe las horas extra de septiembre y octubre. ¿Puedo reclamarlas?' } },\n  { json: { id: 'INQ-03', received_date: '2026-12-01', text: 'Me han echado del trabajo esta semana, no sé ni qué día pone la carta.' } },\n];"
+      },
+      "name": "Sample inquiries",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ],
+      "id": "sample-inquiries"
+    },
+    {
+      "parameters": {
+        "jsCode": "// MOCK of the AI step (Round 1). In production this node is a Basic LLM Chain + Gemini\n// + Structured Output Parser that returns {category, dismissal_date}. The Gemini key returned\n// HTTP 401 on 1 Dec, so this node returns the output the AI is expected to produce.\n// The AI only classifies and extracts; it does NOT compute deadlines.\nconst EXPECTED = {\n  'INQ-01': { category: 'dismissal', dismissal_date: '2026-11-06' },\n  'INQ-02': { category: 'wage_claim', dismissal_date: null },\n  'INQ-03': { category: 'dismissal', dismissal_date: null },\n};\nreturn { json: { ...$json, ...EXPECTED[$json.id], ai_step: 'mock-llm' } };",
+        "mode": "runOnceForEachItem"
+      },
+      "name": "AI classify (MOCK)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ],
+      "id": "ai-classify-(mock)"
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n \"Code\" node (mode: Run Once for Each Item), placed AFTER the AI node.\n// The AI only classifies and extracts the dismissal date. This code decides urgency and the checklist.\n// Expected input fields: category, dismissal_date (YYYY-MM-DD or null), received_date, text\n\nconst HOLIDAYS = new Set([\n  '2025-12-08', '2025-12-24', '2025-12-25', '2025-12-31', '2026-01-01', '2026-01-06', '2026-04-03', '2026-05-01',\n  '2026-08-15', '2026-10-12', '2026-11-02', '2026-12-07', '2026-12-08', '2026-12-24', '2026-12-25', '2026-12-31',\n]); // weekends + national holidays + 24/31 Dec (art. 182 LOPJ). August counts for dismissals.\n// Regional/local holidays are missing: a real firm must use the court calendar\n\nfunction isBusinessDay(d) {\n  const day = d.getUTCDay();\n  return day !== 0 && day !== 6 && !HOLIDAYS.has(d.toISOString().slice(0, 10));\n}\nfunction addBusinessDays(start, n) {\n  const d = new Date(start + 'T00:00:00Z');\n  let added = 0;\n  while (added < n) { d.setUTCDate(d.getUTCDate() + 1); if (isBusinessDay(d)) added++; }\n  return d;\n}\nfunction businessDaysBetween(fromIso, toDate) {\n  const d = new Date(fromIso + 'T00:00:00Z');\n  let count = 0;\n  while (d < toDate) { d.setUTCDate(d.getUTCDate() + 1); if (isBusinessDay(d)) count++; }\n  return count;\n}\n\nconst CHECKLIST = {\n  dismissal: ['Carta de despido', 'Contrato de trabajo', 'Últimas 3 nóminas', 'Informe de vida laboral'],\n  wage_claim: ['Contrato de trabajo', 'Nóminas del periodo reclamado', 'Registro de jornada si existe'],\n  working_conditions: ['Comunicación de la empresa', 'Contrato de trabajo', 'Última nómina'],\n  other: ['Breve descripción del caso'],\n};\n\nconst input = $json;\nconst category = CHECKLIST[input.category] ? input.category : 'other';\nlet deadline = null, businessDaysLeft = null, urgency = 'normal';\n\nif (category === 'dismissal' && input.dismissal_date) {\n  const dl = addBusinessDays(input.dismissal_date, 20); // art. 59.3 Estatuto de los Trabajadores\n  deadline = dl.toISOString().slice(0, 10);\n  businessDaysLeft = businessDaysBetween(input.received_date, dl);\n  urgency = businessDaysLeft < 5 ? 'URGENT' : 'priority';\n} else if (category === 'dismissal') {\n  urgency = 'URGENT: ask the dismissal date today';\n}\n\nconst draft = `Hola, gracias por escribirnos. Para estudiar tu caso necesitamos: ${CHECKLIST[category].join(', ')}. `\n  + (urgency.startsWith('URGENT') ? 'Tu caso tiene un plazo legal muy corto: te llamaremos hoy. ' : 'Te contactaremos en 24-48 horas. ')\n  + 'Este mensaje no es asesoramiento jurídico. Un abogado revisará tu consulta.';\n\nreturn {\n  json: {\n    ...input,\n    category,\n    filing_deadline: deadline,\n    business_days_left: businessDaysLeft,\n    urgency,\n    documents_to_request: CHECKLIST[category],\n    draft_reply_for_lawyer_approval: draft,\n  },\n};\n",
+        "mode": "runOnceForEachItem"
+      },
+      "name": "Deadline and checklist (code)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ],
+      "id": "deadline-and-checklist-(code)"
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Sample inquiries",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sample inquiries": {
+      "main": [
+        [
+          {
+            "node": "AI classify (MOCK)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI classify (MOCK)": {
+      "main": [
+        [
+          {
+            "node": "Deadline and checklist (code)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "pinData": {}
+}
