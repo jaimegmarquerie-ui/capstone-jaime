@@ -50,6 +50,7 @@ cp .env.example .env                                  # then fill in your own ke
 | Dashboard | Open `dashboard/dashboard.pbix` in Power BI Desktop (screenshot in `dashboard/`) |
 | n8n POC | Import `n8n/workflow.json` into n8n (⋯ → Import from File) and click *Execute workflow*. Offline check of the same node code: `node n8n/run_workflow_offline.js` (output saved in `n8n/test_run_output.json`) |
 | LangSmith sample | `python langsmith/extract_and_verify.py` (offline test: `--mock`). Round 1 traces are in the LangSmith project `default` (screenshots in `langsmith/`) |
+| **MVP (Round 2)** | `streamlit run mvp/app.py` · tests: `python mvp/test_mvp.py` · see [`mvp/mvp_documentation.md`](mvp/mvp_documentation.md) |
 
 ## Round 1 checklist (status on 1 Dec 2026)
 - [x] Research pack (`research/`)
@@ -63,3 +64,6 @@ cp .env.example .env                                  # then fill in your own ke
 - **The AI step is mocked in the LangSmith evidence and in the n8n workflow.** The Gemini API key returned HTTP 401 on 1 Dec (the key's Google Cloud project had been deleted; the new key was not active yet). The mocked step returns the output the AI is expected to produce; **the deterministic checks and the deadline calculation are real** and are what the system relies on. The real Gemini run is planned for Round 2.
 - The firm data is synthetic (seed 42); the public figures and court sanctions are real and sourced.
 - Regional/local holidays and the suspension of the deadline during conciliation are not modelled.
+
+## MVP (Round 2)
+Streamlit app for the verified case file: pick a case, see every extracted fact with its literal quote and page, green/red checks, the filing deadline and a coverage report; the lawyer reviews the red items and approves. Run `streamlit run mvp/app.py` from the repo root. Details, modes and limitations: [`mvp/mvp_documentation.md`](mvp/mvp_documentation.md).

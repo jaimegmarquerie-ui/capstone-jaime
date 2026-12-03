@@ -1,5 +1,6 @@
 {
   "case_01": {"dismissal_date": "2026-11-03", "start_date": "2019-03-15", "annual_salary_contract": 21000, "monthly_salary_payslip": 1500, "payments_per_year": 14, "category": "Auxiliar administrativa", "expected_flags": []},
   "case_02": {"dismissal_date": "2026-10-13", "start_date": "2021-06-01", "annual_salary_contract": 28000, "monthly_salary_payslip": 1850, "payments_per_year": 14, "category": "Oficial de primera", "expected_flags": ["salary_mismatch"]},
-  "case_03": {"dismissal_date": null, "start_date": "2015-09-02", "annual_salary_contract": 25200, "monthly_salary_payslip": null, "payments_per_year": 12, "category": "Técnica de logística", "expected_flags": ["missing_dismissal_date", "missing_payslip"]}
+  "case_03": {"dismissal_date": null, "start_date": "2015-09-02", "annual_salary_contract": 25200, "monthly_salary_payslip": null, "payments_per_year": 12, "category": "Técnica de logística", "expected_flags": ["missing_dismissal_date", "missing_payslip"]},
+  "case_04": {"dismissal_date": "2026-11-11", "start_date": "2022-02-14", "annual_salary_contract": 22400, "monthly_salary_payslip": 1540, "payments_per_year": 14, "category": "Oficial administrativa", "professional_group_level": "Grupo C, Nivel 2", "agreement_min_annual_salary": 23100, "expected_flags": ["salary_mismatch"], "expected_extra_flags": ["below_agreement_minimum"]}
 }

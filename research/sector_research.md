@@ -20,6 +20,7 @@
 - **Price of a lawyer's hour:** an employment lawyer charges roughly **€90–200 per hour** (fee guides, 2026). Every hour of non-billable work has a real opportunity cost.
 
 ## 3. The problem we found
+0. **Case files are large.** A typical dismissal file has 15–25 documents and 60–90 pages; complex ones exceed 150 pages (see `case_file_volume_and_time.md`).
 1. **Too much time is not billable.** In a 2025 survey of 633 small-firm lawyers, **41.9 % said less than half of their time is billable** (Wolters Kluwer). Reading and organising client documents at the start of a case is a typical non-billable task.
 2. **Tight legal deadlines.** A worker has **20 business days** to challenge a dismissal (art. 59.3 Estatuto de los Trabajadores). Clients often arrive late, so the firm must extract dates and key facts fast and without mistakes.
 3. **Lawyers already use AI, but unsafely.** **88 %** of solo lawyers and small firms in Spain already use AI (vLex, 2026), mostly general chatbots. This creates two risks:

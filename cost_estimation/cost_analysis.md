@@ -1,5 +1,7 @@
 # Cost analysis (Round 1 estimate)
 
+> **Updated on 3 Dec 2026 (Round 2): why the price changed.** This file is the Round 1 estimate of the effort to build all three use cases (≈ €6,300 at €300/day); it is still useful as a measure of the consultant's own build effort. The **price to the client** has changed. Market research on 2–3 Dec found legal AI tools that are cheap and broad (LAIER €19.99 per user per month covers email, calendar, deadlines, contracts and a case file; Maite €99–119 per user). A new provider cannot win on breadth or on a large upfront fee, so the entry offer is **only verified dismissal files with a real person behind them**: first file free with a 30-minute call, €10 per file, a 10-file bundle at €85, or **€89/month for up to 20 files** (≈ €15.70 per person for a 6-person firm, less than one LAIER user), personal support and maintenance included, paid in advance, no commitment. It is an **entry strategy**: prices are reviewed at 12 months or 10 clients, new modules are sold separately and measured savings justify higher prices. **Price roadmap with the first improvements:** €89 at launch (verified case file from PDFs + deadlines straight to the calendar); €99 for new clients when email-forward intake and the verified timeline arrive (months 3–5); about €109 at 12 months or 10 clients. The first 10 firms (founders) keep €89 for 12 months and get the improvements at no extra cost. Improvements cost build time, not money. Details, build time and ROI: [`../docs/roi_and_risks.md`](../docs/roi_and_risks.md).
+
 Scope priced: verified case file (use case 1) + deadline calculator (use case 2) + inquiry triage (use case 3), set up for one 6-person firm, up to a pilot-ready system. Consulting-conversation level: every figure has an explicit assumption.
 
 ## 1. Upfront cost (build)
@@ -36,10 +38,10 @@ Currency assumption: 1 USD ≈ 0.92 EUR (to check on the day of the proposal).
 ## 3. Value side (input for the ROI in Round 2)
 | Assumption | Value |
 |---|---|
-| New cases per month | ~21 (synthetic data) |
-| Manual case-file preparation today | ~2.9 h per case (synthetic data) |
-| Target with the system (review of red items only) | ~0.5 h per case (hypothesis to measure in the pilot) |
-| Lawyer hours freed per month | ≈ 21 × 2.4 ≈ 50 h |
+| New cases per month | ~21 (synthetic data, to be confirmed by the firm) |
+| Manual case-file preparation today | 2.3 / **2.6** / 2.9 h per case (conservative / central / optimistic; 65–85 pages at ~40 pages/h + cross-checks; see `research/case_file_volume_and_time.md`) |
+| Time with the system (letter + red items + spot-checks) | 1.0 / **0.75** / 0.5 h per case (hypothesis to measure in the pilot) |
+| Lawyer hours freed per month | 27 / **39** / 50 h |
 | Value of a lawyer hour | €90–200 (public fee guides); use €90 to be conservative |
 
 The full ROI (12 and 36 months, break-even) is calculated in Round 2. The biggest uncertainty is how many freed hours become billable hours, so the pilot must measure it.

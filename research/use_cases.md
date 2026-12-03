@@ -5,13 +5,13 @@ All three use cases follow the same rule: **the AI reads, code checks, the lawye
 ## Use case 1 · Verified case file (main use case → MVP in Round 2)
 | | |
 |---|---|
-| Problem | A lawyer spends ~2.9 h (assumption) reading a new client's documents (dismissal letter, contract, payslips, employment history) to build the case file |
+| Problem | A typical dismissal file has 15–25 documents and 60–90 pages (dismissal letter, contract, 12 payslips, employment history, collective agreement, emails). A lawyer spends 2.3–2.9 h (central value 2.6 h) reading and cross-checking it to build the case file. See `case_file_volume_and_time.md` |
 | Input | The client's documents (PDF/text) |
 | AI does | Extracts key facts (dates, salary, seniority, category, reason given) **with the literal quote and page for each one** |
 | Code does | Checks every quote exists in the document; compares documents (salary in payslip vs. contract; dismissal date in letter vs. employment history); flags empty mandatory fields |
 | Lawyer does | Reviews only the red items, then approves the case file |
 | Output | A one-page case file: green = verified with a link to the page, red = needs review, with the reason |
-| Success metric | Preparation time from ~2.9 h to < 30 min per case; 0 unverified quotes accepted |
+| Success metric | Preparation time from 2.6 h to 0.75 h per case (central; range 0.5–1.0 h); 0 unverified quotes accepted |
 | Fit for size | Highest value per hour saved; no integration needed for a first version |
 
 ## Use case 2 · Deadlines and severance estimate

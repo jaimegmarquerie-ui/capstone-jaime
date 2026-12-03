@@ -70,9 +70,9 @@ def make_cases() -> pd.DataFrame:
         while intake.weekday() >= 5:  # firm opens Mon-Fri
             intake += timedelta(days=1)
         case_type = random.choices(types, weights)[0]
-        pages = int(np.clip(rng.normal(70, 30), 15, 180))
-        # Manual preparation of the case file (reading, timeline, key data): assumption A2
-        prep_manual = round(float(np.clip(1.2 + pages * 0.025 + rng.normal(0, 0.4), 1.0, 6.5)), 2)
+        pages = int(np.clip(rng.normal(75, 30), 15, 180))  # typical dismissal file 60-90 pages (research/case_file_volume_and_time.md)
+        # Manual preparation (assumption A2): reading at ~40 pages/h + ~0.7 h of cross-checks
+        prep_manual = round(float(np.clip(0.7 + pages / 40 + rng.normal(0, 0.4), 1.0, 6.5)), 2)
         dismissal_date = deadline = None
         bdays_left = None
         if case_type.startswith("Dismissal"):

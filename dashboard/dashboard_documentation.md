@@ -2,14 +2,14 @@
 
 **File:** `dashboard/dashboard.pbix` (Power BI Desktop) · **Audience:** Chleo, managing partner (non-technical) · **Reading time:** about 2 minutes
 
-**Dashboard title (the one message):** *"Lexora loses ~60 lawyer hours a month preparing case files, under 20-day deadlines, and unverified AI is already costing Spanish lawyers fines."*
+**Dashboard title (the one message):** *"Lexora loses ~53 lawyer hours a month preparing case files, under 20-day deadlines, and unverified AI is already costing Spanish lawyers fines."*
 
 ## Metrics and why each one is there
 The dashboard follows three questions: **A. what is the problem**, **B. why this use case**, **C. why trust the numbers**.
 
 | # | Metric (visual) | Source | Question | Headline on the visual |
 |---|---|---|---|---|
-| 1 | Average preparation time per new case (card) + total preparation hours per month (line) | `cases.csv` (synthetic) | A | "Every new case costs ~2.9 lawyer hours before any billable work starts" |
+| 1 | Average preparation time per new case (card) + total preparation hours per month (line) | `cases.csv` (synthetic) | A | "Every new case costs ~2.5 lawyer hours before any billable work starts" |
 | 2 | Share of small-firm lawyers whose time is less than half billable (card: 41.9 %) | Wolters Kluwer 2025 (public) | A | "The problem is sector-wide, not only Lexora's" |
 | 3 | New cases in the Social jurisdiction, Q3 2025 (card: 115,342; +1.2 %) | CGPJ (public) | B | "Employment-law demand keeps growing while other jurisdictions fall" |
 | 4 | Dismissal cases by business days left at intake (column chart, < 5 days in orange) | `cases.csv` (synthetic) | B | "1 in 6 dismissal clients arrives with fewer than 5 business days left" |
@@ -48,8 +48,8 @@ The firm's figures are synthetic hypotheses that the pilot must measure. Public 
 `dashboard.pbix` + `screenshot_dashboard.png`. Four visuals (A–B–C):
 | Visual | Headline | Block |
 |---|---|---|
-| Card: avg `prep_hours_manual` = 2.91 | Each case takes ~2.9 hours of manual preparation | A – problem |
-| Line: sum of hours by `intake_month` | ~60 hours a month go into preparing case files | A – size |
+| Card: avg `prep_hours_manual` = 2.54 | Each case takes ~2.5 hours of manual preparation (central estimate 2.6 h, see `research/case_file_volume_and_time.md`) | A – problem |
+| Line: sum of hours by `intake_month` | ~53 hours a month go into preparing case files | A – size |
 | Columns: count of cases by `business_days_left_at_intake` | 1 in 6 dismissals arrives with fewer than 5 business days left (22/134 = 16.4 %) | B – relevance |
 | Table: court sanctions | Spanish courts already fine lawyers for AI-invented citations | C – trust (real, sourced) |
 
