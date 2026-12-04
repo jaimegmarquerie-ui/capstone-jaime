@@ -18,7 +18,7 @@
 **Tokens and cost:** the script sends the token counts of every Gemini call to LangSmith. If LangSmith does not show a cost for the Gemini model automatically, calculate it from the tokens: input tokens × $0.30 / 1M + output tokens × $2.50 / 1M (Gemini 2.5 Flash, paid tier).
 
 ## Evidence (1 Dec 2026)
-**Run type: `--mock --trace`.** The Gemini call could not be made on 1 Dec: every request returned HTTP 401 (the API key belonged to a Google Cloud project that had been deleted; a new key in a new project was not yet active). The traced runs therefore use a **simulated AI step** (fixed extraction) with the **real deterministic checks**, and are tagged `mock-llm`. The real Gemini run is scheduled for Round 2.
+**Run type: `--mock --trace`.** The Gemini call could not be made on 1 Dec: every request returned HTTP 401 (the API key belonged to a Google Cloud project that had been deleted; a new key in a new project was not yet active). The traced runs therefore use a **simulated AI step** (fixed extraction) with the **real deterministic checks**, and are tagged `mock-llm`. **Update (Round 2):** the real Gemini runs were done on 2 Dec (3/3 cases correct, `screenshot_real_run.png`) and on 3 Dec (case_04 in the MVP, identical to the simulation).
 
 The 4 failed traces in the project are the real Gemini attempts that returned 401: failures are visible too, which is part of the observability story.
 

@@ -34,8 +34,8 @@ python mvp/test_mvp.py          # acceptance tests (mock mode, no AI calls, no k
 
 ## case_04 · a "typical" file
 28 pages, fully fictitious: detailed disciplinary dismissal letter (letter dated 10/11/2026, effect 11/11/2026), contract and annex, 12 payslips, employment history, settlement, 3 emails and a **fictitious** 2026 salary table inspired by the Madrid office-sector agreement. Two traps, both caught by code:
-- payslip base salary 1,540 € vs. contract 22,400 € / 14 = 1,600 € → `salary_mismatch`;
-- contract 22,400 € below the table minimum of 23,100 € for Group C, Level 2 → `below_agreement_minimum`, annual difference 700 €.
+- payslip base salary €1,540 vs. contract €22,400 / 14 = €1,600 → `salary_mismatch`;
+- contract €22,400 below the table minimum of €23,100 for Group C, Level 2 → `below_agreement_minimum`, annual difference €700.
 A third, deliberate distractor (letter date vs. effect date) must stay green. With the client arriving on 04/12/2026 the deadline is 11/12/2026: **3 business days left, URGENTE**.
 
 Why it matters: a typical dismissal file has 60–90 pages; see the time-saving scenarios in [`../research/case_file_volume_and_time.md`](../research/case_file_volume_and_time.md).

@@ -26,11 +26,11 @@
 ## 4. Proof of concept and MVP (what exists and works)
 | Piece | Evidence |
 |---|---|
-| **n8n POC** (inquiry triage, Round 1) | `n8n/workflow.json`, screenshots, offline run `n8n/test_run_output.json` |
+| **n8n POC** (inquiry triage, Round 1) | `n8n/workflow.json`, screenshots, offline run `n8n/test_run_output.json`. In the 1 Dec run the AI step returned a fixed answer (Gemini key error); the real Gemini call is proven in LangSmith and the MVP |
 | **LangSmith** (traced AI extraction) | Real Gemini run, 3/3 cases correct on 2 Dec 2026 (`langsmith/screenshot_real_run.png`) |
 | **MVP** (Streamlit app) | `mvp/`; **25/25 automated tests passed on the student's laptop** (2 Dec 2026); documentation `mvp/mvp_documentation.md` |
 | **Demo case** | `case_04`: 28 pages, two traps (payslip 1,540 vs. contract 1,600; salary below the agreement minimum → €700/year difference) and one distractor (letter date vs. effect date); deadline 11/12/2026, URGENT |
-| **Video** | *(link to add after recording)* |
+| **Video** | [`demo_video.mp4`](../demo_video.mp4) in the repo root: 2:18, no sound. Part 1 (0:00) is the POC: n8n, LangSmith and the real Gemini run. Part 2 (1:17) is the MVP captured live on 4 Dec 2026: case_04, page-19 quote, approval locked until both red items are reviewed |
 
 ## 5. Success metrics (for the pilot)
 | Metric | Target |

@@ -1,7 +1,7 @@
 # EU AI Act compliance (Round 2)
 
 **System assessed:** the verified case file (MVP) and the inquiry triage workflow (n8n) for *Lexora Laboral*, a fictitious 6-person employment-law firm in Madrid.
-**Regulation:** Regulation (EU) 2024/1689 (AI Act), as amended by the *digital omnibus* published in the Official Journal on 24 July 2026.
+**Regulation:** Regulation (EU) 2024/1689 (AI Act), as amended by the *digital omnibus* (Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026, in force since 27 July 2026).
 **Conclusion in one line:** neither system is prohibited or high-risk under the AI Act as designed; the triage workflow has to respect the transparency rules if it ever replies to people directly; we apply high-risk-style good practices voluntarily because they are also what the client buys.
 
 > This is a consultant's assessment for a fictitious case, not legal advice. Points marked *to verify* must be checked against the final consolidated text before a real deployment.
@@ -40,7 +40,7 @@ None apply. The systems do not manipulate people, exploit vulnerabilities, score
 - **Good practice we apply anyway:** the firm tells its clients, in the engagement letter, that AI tools help prepare the file and that a lawyer checks everything. The MVP footer and the approved file both state "AI draft verified by code; reviewed and approved by a lawyer".
 
 ## 6. AI literacy (art. 4)
-Since 2 Feb 2025, providers and deployers must take measures so that their staff have sufficient AI literacy. *To verify:* the digital omnibus proposed softening this duty; check the final text. **We include it anyway:** 3 hours of training per person (included in the ROI) on what the system does, what it cannot do, why greens must be spot-checked and how to report an error.
+Since 2 Feb 2025, providers and deployers have had to take AI-literacy measures for their staff. The digital omnibus (Regulation (EU) 2026/1744) kept the duty in a softer form: providers and deployers must take measures to **support** the AI literacy of the people who operate the system, without a required level for any individual (verified on 4 Dec 2026). **What we do:** 3 hours of training per person (included in the ROI) on what the system does, what it cannot do, why greens must be spot-checked and how to report an error.
 
 ## 7. Voluntary good practices (high-risk style)
 | Practice | How the MVP does it today | Production |
